@@ -46,10 +46,6 @@ smart-pantry/
 ├── WBS.md
 ├── SYSTEM_ARCHITECTURE.md
 ├── README.md
-├── docs/
-│   ├── DEMO_VIDEO_SCRIPT.md
-│   ├── PROJECT_REPORT.md
-│   └── test_cases.md
 ├── backend/
 │   ├── manage.py
 │   ├── requirements.txt
