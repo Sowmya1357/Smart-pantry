@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bgHero" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="55%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="210" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#064e3b" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="360" rx="24" fill="url(#bgHero)"/>
+  <circle cx="560" cy="60" r="90" fill="#fde68a" fill-opacity="0.18"/>
+  <circle cx="70" cy="300" r="110" fill="#ffffff" fill-opacity="0.12"/>
+  <path d="M0 245 Q320 215 640 245 L640 360 L0 360 Z" fill="url(#wood)"/>
+
+  <!-- Center Rice Bowl -->
+  <g filter="url(#shadow)">
+    <ellipse cx="320" cy="242" rx="115" ry="26" fill="#065f46" fill-opacity="0.25"/>
+    <path d="M210 175 C210 250 430 250 430 175 Z" fill="#ffffff"/>
+    <path d="M210 175 C210 198 430 198 430 175 C430 152 210 152 210 175 Z" fill="#fef9c3"/>
+    <!-- Veggies & herbs in bowl -->
+    <circle cx="280" cy="170" r="11" fill="#ef4444"/>
+    <circle cx="325" cy="166" r="12" fill="#22c55e"/>
+    <circle cx="360" cy="174" r="10" fill="#f97316"/>
+    <circle cx="304" cy="178" r="9" fill="#eab308"/>
+    <circle cx="342" cy="180" r="8" fill="#16a34a"/>
+    <ellipse cx="315" cy="160" rx="18" ry="8" fill="#fde047"/>
+    <ellipse cx="292" cy="165" rx="6" ry="3" fill="#ffffff"/>
+    <ellipse cx="348" cy="164" rx="7" ry="3" fill="#ffffff"/>
+  </g>
+
+  <!-- Tomato (left) -->
+  <g filter="url(#shadow)">
+    <circle cx="135" cy="215" r="42" fill="#ef4444"/>
+    <ellipse cx="122" cy="198" rx="12" ry="7" transform="rotate(-25 122 198)" fill="#fca5a5" fill-opacity="0.65"/>
+    <path d="M135 173 C128 164 118 168 126 177 C118 179 124 186 135 180 C145 186 152 179 144 177 C151 168 141 164 135 173 Z" fill="#16a34a"/>
+  </g>
+
+  <!-- Bell Pepper / Capsicum (right) -->
+  <g filter="url(#shadow)">
+    <rect x="468" y="160" width="38" height="72" rx="18" fill="#facc15"/>
+    <rect x="492" y="156" width="40" height="78" rx="19" fill="#eab308"/>
+    <rect x="515" y="162" width="36" height="70" rx="18" fill="#ca8a04"/>
+    <path d="M510 156 C510 140 524 136 526 144" stroke="#15803d" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Spinach leaves (top left) -->
+  <g filter="url(#shadow)">
+    <path d="M150 95 C175 65 215 80 198 118 C184 142 145 135 150 95 Z" fill="#16a34a"/>
+    <path d="M154 126 L186 92" stroke="#86efac" stroke-width="3" stroke-linecap="round"/>
+    <path d="M105 125 C120 100 155 108 144 138 C134 158 102 152 105 125 Z" fill="#22c55e"/>
+  </g>
+
+  <!-- Egg (top right) -->
+  <g filter="url(#shadow)">
+    <ellipse cx="475" cy="98" rx="44" ry="34" fill="#ffffff"/>
+    <circle cx="478" cy="96" r="16" fill="#f59e0b"/>
+    <circle cx="473" cy="91" r="5" fill="#fef3c7" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Garlic & Steam -->
+  <path d="M292 128 Q284 110 296 96" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M322 122 Q314 102 326 86" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M352 128 Q344 110 356 96" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
+</svg>

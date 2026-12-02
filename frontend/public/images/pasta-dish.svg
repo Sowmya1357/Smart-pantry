@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <defs>
+    <linearGradient id="pastaBg" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+    <filter id="sPasta" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#991b1b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="220" fill="url(#pastaBg)"/>
+  <circle cx="340" cy="175" r="60" fill="#ef4444" fill-opacity="0.15"/>
+  <g filter="url(#sPasta)">
+    <circle cx="200" cy="115" r="82" fill="#ffffff"/>
+    <circle cx="200" cy="115" r="68" fill="#ef4444" fill-opacity="0.9"/>
+    <!-- Pasta swirls -->
+    <path d="M155 110 C175 82 225 82 245 110" stroke="#fde047" stroke-width="11" stroke-linecap="round"/>
+    <path d="M162 128 C185 100 220 102 238 130" stroke="#facc15" stroke-width="11" stroke-linecap="round"/>
+    <path d="M172 142 C192 122 214 122 230 140" stroke="#fef08a" stroke-width="10" stroke-linecap="round"/>
+    <!-- Basil leaves & tomato -->
+    <ellipse cx="195" cy="95" rx="11" ry="6" transform="rotate(-25 195 95)" fill="#16a34a"/>
+    <ellipse cx="212" cy="100" rx="10" ry="6" transform="rotate(25 212 100)" fill="#22c55e"/>
+    <circle cx="172" cy="112" r="7" fill="#dc2626"/>
+    <circle cx="228" cy="118" r="7" fill="#dc2626"/>
+  </g>
+</svg>

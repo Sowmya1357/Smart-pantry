@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <defs>
+    <linearGradient id="eggBg" x1="0" y1="0" x2="400" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#dcfce7"/>
+    </linearGradient>
+    <filter id="sEgg" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#854d0e" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="400" height="220" fill="url(#eggBg)"/>
+  <circle cx="70" cy="40" r="50" fill="#f59e0b" fill-opacity="0.16"/>
+  <g filter="url(#sEgg)">
+    <circle cx="200" cy="115" r="82" fill="#ffffff"/>
+    <!-- Folded golden omelette -->
+    <path d="M135 120 C135 72 265 72 265 120 C265 150 135 150 135 120 Z" fill="#facc15"/>
+    <path d="M142 120 C165 104 235 104 258 120" stroke="#eab308" stroke-width="5" stroke-linecap="round"/>
+    <!-- Veggies & herbs on omelette -->
+    <circle cx="176" cy="108" r="6" fill="#ef4444"/>
+    <circle cx="222" cy="106" r="6" fill="#ef4444"/>
+    <circle cx="200" cy="100" r="5" fill="#16a34a"/>
+    <circle cx="190" cy="124" r="5" fill="#22c55e"/>
+    <circle cx="215" cy="126" r="5" fill="#16a34a"/>
+  </g>
+</svg>

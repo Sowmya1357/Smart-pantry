@@ -1,0 +1,70 @@
+:root {
+  /* Palette — Warm Editorial Paper & Terracotta */
+  --bg-canvas: #fbf8f3;
+  --bg-surface: #ffffff;
+  --bg-muted: #f4efe6;
+  --bg-inset: #f9f6f0;
+
+  --text-primary: #1e1916;
+  --text-secondary: #5c524a;
+  --text-muted: #786d63;
+
+  /* Accent Orange (WCAG AA >= 4.5:1 with white text) */
+  --accent-orange: #c04416;
+  --accent-orange-hover: #9f350e;
+  --accent-orange-bright: #d95a2b;
+  --accent-orange-soft: #fdf0ea;
+  --accent-orange-border: #f2c5b3;
+
+  /* Semantic Culinary Tones */
+  --amber-soft: #fff1e0;
+  --amber-border: #f0c28c;
+  --amber-ink: #8a360d;
+
+  --sage-soft: #e6f0ea;
+  --sage-border: #b8d3c3;
+  --sage-ink: #1b5135;
+
+  --rust-soft: #fdece8;
+  --rust-border: #f3c1b7;
+  --rust-ink: #99281a;
+
+  --border-subtle: #e6ddd0;
+  --border-strong: #cfc2b0;
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.95rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.3rem;
+  --text-2xl: clamp(1.65rem, 2.4vw, 2.2rem);
+
+  /* Spacing Scale (4px base) */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.25rem;
+  --sp-6: 1.5rem;
+  --sp-8: 2rem;
+  --sp-10: 2.5rem;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 1px 2px rgba(30, 25, 22, 0.04);
+  --shadow-sm: 0 3px 12px rgba(30, 25, 22, 0.05);
+  --shadow-md: 0 10px 26px rgba(30, 25, 22, 0.09);
+  --shadow-lg: 0 22px 48px rgba(30, 25, 22, 0.22);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --focus-ring: 0 0 0 3px rgba(192, 68, 22, 0.24);
+}
