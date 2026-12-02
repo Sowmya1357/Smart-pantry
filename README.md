@@ -32,9 +32,7 @@ A Proof of Concept (POC) web application built for the **PiOne Technologies** Pr
 - [TAD.md](./TAD.md) — Technical Architecture Document (API contracts, schema, algorithm)
 - [WBS.md](./WBS.md) — Work Breakdown Structure
 - [SYSTEM_ARCHITECTURE.md](./SYSTEM_ARCHITECTURE.md) — System context, component & sequence diagrams
-- [docs/test_cases.md](./docs/test_cases.md) — Automated and manual test cases
-- [docs/PROJECT_REPORT.md](./docs/PROJECT_REPORT.md) — Structured 5-page assessment report draft
-- [docs/DEMO_VIDEO_SCRIPT.md](./docs/DEMO_VIDEO_SCRIPT.md) — 3–5 minute demo walkthrough script
+
 
 ---
 
